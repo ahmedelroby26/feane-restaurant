@@ -1,0 +1,13 @@
+/* Set all colors for the project */
+:root{
+    --primary:#ffbe33;
+    --primary-hover:#e69c00;
+    --dark:#222831;
+    --light:#f1f2f3;
+}
+/* Set margins and padding for all elements */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
