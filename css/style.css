@@ -11,3 +11,43 @@
     padding:0;
     box-sizing:border-box;
 }
+body{
+    font-family:'Open Sans', sans-serif;
+    color:#0c0c0c;
+}
+/* Yellow Button */
+.btn-order{
+    background-color:var(--primary);
+    color:#ffffff;
+    border-radius:45px;
+    padding: 10px 30px;
+}
+.btn-order:hover{
+    background-color:var(--primary-hover);
+    color:#ffffff;
+}
+/* Header */
+.header_section{
+    background-color:var(--dark);
+}
+.header_section .navbar-brand{
+    font-family:Dancing Script, cursive;
+    font-size: 32px;
+    color: #ffffff;
+}
+.header_section .nav-link{
+    color: #ffffff;
+}
+.header_section .nav-link.active, .header_section .nav-link:hover{
+    color: var(--primary);
+}
+/* Hero */
+.hero_section{
+    background-color:var(--dark);
+    color:#ffffff;
+    padding:80px 0;
+}
+.hero_section h1{
+    font-size: 48px;
+    font-weight: 700;
+}
