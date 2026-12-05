@@ -41,6 +41,9 @@ body{
 .header_section .nav-link{
     color: #ffffff;
 }
+.header_section .nav-link[href="#home"]{
+    color:var(--primary);
+}
 .header_section .nav-link.active, .header_section .nav-link:hover{
     color: var(--primary);
 }
@@ -218,5 +221,35 @@ body{
     display:flex;
     align-items:center;
     justify-content:center;
+    text-decoration:none;
+}
+/* About */
+.about_section{
+    background-color:var(--dark);
+    color:#ffffff;
+    padding: 90px 0;
+}
+.about_section .row{
+    align-items:center;
+}
+.about_section .img-box{
+    width: 100%;
+}
+.about_section .heading_container{
+    margin-bottom: 15px;
+}
+.about_section .heading_container h2{
+    font-family:'Dancing Script', cursive;
+    font-size: 40px;
+    text-align:center;
+}
+.about_section .details-box p{
+    margin-bottom: 25px;
+    text-align: center;
+}
+.about_section .details-box .btn-order{
+    display:table;
+    margin:0 auto;
+    color:#ffffff;
     text-decoration:none;
 }
