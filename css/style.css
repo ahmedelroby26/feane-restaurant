@@ -135,3 +135,83 @@ body{
         height:120px;
     }
 }
+/* Our Menu */
+.food_section{
+    padding: 80px 0;
+    background-color: #ffffff;
+}
+.food_section .heading_container{
+    text-align: center;
+    margin-bottom: 45px;
+}
+.food_section .heading_container h2{
+    font-family: 'Dancing Script', cursive;
+    font-size: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+.food_box{
+    display:flex;
+    flex-direction:column;
+    height:100%;
+    background-color:var(--dark);
+    color:#ffffff;
+    border-radius:10px;
+    overflow:hidden;
+    margin-bottom: 30px;
+    box-shadow:0 4px 10px rgba(0,0,0,.2);
+}
+.food_box .img-box{
+    height: 215px;
+    flex-shrink:0;
+    background-color:#c9cece;
+    border-radius:10px 10px 0 40px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.food_box .img-box img{
+    max-width:100%;
+    max-height:100%;
+    padding:25px;
+    object-fit:contain;
+}
+.food_box .details-box{
+    display:flex;
+    flex:1;
+    flex-direction:column;
+    padding:20px;
+}
+.food_box .details-box h5{
+    font-weight: 600;
+    margin-bottom:6px;
+}
+.food_box .details-box p{
+    font-size:13px;
+    line-height:1.4;
+    margin-bottom:16px;
+}
+.food_box .options{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:auto;
+    padding-bottom: 20px;
+}
+.food_box .options h6{
+    font-size: 18px;
+    margin:0;
+}
+.food_box .options a{
+    width: 40px;
+    height: 40px;
+    color:#ffffff;
+    border-radius: 50%;
+    background-color:var(--primary);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+}
