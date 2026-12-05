@@ -276,4 +276,116 @@ body{
 .book_section button.btn-order{
     border:none;
     margin-top: 15px;
+    margin-bottom: 30px;
+}
+/* Testimonials */
+.client_section{
+    padding: 50px 0 30px;
+}
+.client_section .container{
+    max-width:656px;
+}
+.client_section .heading_container{
+    text-align:center;
+    margin-bottom:22px;
+}
+.client_section .heading_container h2{
+    font-family:'Dancing Script', cursive;
+    font-size:20px;
+}
+.client_section .row{
+    row-gap:12px;
+}
+.client_box{
+    background-color: var(--dark);
+    color: #ffffff;
+    border:1px solid #111111;
+    border-radius:4px;
+    padding:10px;
+    height:100%;
+    min-height:142px;
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:space-between;
+}
+.client_text p{
+    font-size:9px;
+    line-height:1.4;
+    margin-bottom:6px;
+}
+.client_text h5{
+    font-size:12px;
+    font-weight: 600;
+    margin-bottom:2px;
+}
+.client_text span{
+    color:#9da4ac;
+    font-size:9px;
+}
+.client_img img{
+    width:46px;
+    height:46px;
+    border-radius: 50%;
+    border:3px solid var(--primary);
+    object-fit: cover;
+}
+.client_img{
+    margin-top:10px;
+}
+
+/* Footer */
+.footer_section{
+    background-color: var(--dark);
+    color: #ffffff;
+    padding: 75px 0 0;
+    text-align: center;
+}
+.footer_section h4{
+    font-family: 'Dancing Script', cursive;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+.footer_contact a{
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+.footer_contact a:hover{
+    color: var(--primary);
+}
+.footer_logo{
+    font-family: 'Dancing Script', cursive;
+    font-size: 38px;
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+}
+.footer_social a{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    color: var(--light);
+    margin: 0 3px;
+    text-decoration: none;
+}
+.footer_social a:hover{
+    background-color: var(--primary);
+}
+.footer_info{
+    margin-top: 50px;
+    padding: 20px 0;
+    border-top: 1px solid rgba(255,255,255,0.15);
+}
+.footer_info p{
+    margin: 0;
+}
+.footer_info a{
+    color: var(--primary);
+    text-decoration: none;
 }
