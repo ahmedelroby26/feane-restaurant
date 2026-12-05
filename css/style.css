@@ -28,6 +28,9 @@ body{
 }
 /* Header */
 .header_section{
+    position:sticky;
+    top:0;
+    z-index:1030;
     background-color:var(--dark);
 }
 .header_section .navbar-brand{
@@ -144,6 +147,9 @@ body{
     text-align: center;
     margin-bottom: 45px;
 }
+.food_section .row{
+    row-gap:24px;
+}
 .food_section .heading_container h2{
     font-family: 'Dancing Script', cursive;
     font-size: 40px;
@@ -160,7 +166,6 @@ body{
     color:#ffffff;
     border-radius:10px;
     overflow:hidden;
-    margin-bottom: 30px;
     box-shadow:0 4px 10px rgba(0,0,0,.2);
 }
 .food_box .img-box{
@@ -173,9 +178,9 @@ body{
     justify-content:center;
 }
 .food_box .img-box img{
+    width:140px;
+    height:140px;
     max-width:100%;
-    max-height:100%;
-    padding:25px;
     object-fit:contain;
 }
 .food_box .details-box{
