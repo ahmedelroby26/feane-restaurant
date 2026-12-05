@@ -253,3 +253,27 @@ body{
     color:#ffffff;
     text-decoration:none;
 }
+/* Book A Table */
+.book_section{
+    padding: 90px 0;
+}
+.book_section .heading_container{
+    margin-bottom: 25px;
+}
+.book_section .heading_container h2{
+    font-family:'Dancing Script', cursive;
+    font-size: 40px;
+}
+.book_section .form-control{
+    height: 50px;
+    width: 75%;
+    border-radius: 5px;
+    border: 1px solid #999;
+}
+.book_section .form-control::placeholder{
+    color:#222222;
+}
+.book_section button.btn-order{
+    border:none;
+    margin-top: 15px;
+}
